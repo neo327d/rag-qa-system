@@ -1,0 +1,587 @@
+[33mWARNING[0m:  [28-05-2026 08:45:39] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 08:45:39] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component System
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component SimpleQuotaEnforcer
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component SimpleRateLimitEnforcer
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component LocalExecutor
+[36mDEBUG[0m:    [28-05-2026 08:45:39] Starting component SegmentAPI
+[31mERROR[0m:    [28-05-2026 08:45:39] Failed to send telemetry event ServerStartEvent: capture() takes 1 positional argument but 3 were given
+[32mINFO[0m:     [28-05-2026 08:45:39] Started server process [[36m8880[0m]
+[32mINFO[0m:     [28-05-2026 08:45:39] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 08:45:39] Application startup complete.
+[32mINFO[0m:     [28-05-2026 08:45:39] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 08:46:01] Shutting down
+[32mINFO[0m:     [28-05-2026 08:46:01] Waiting for application shutdown.
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component System
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component SegmentAPI
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component LocalExecutor
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component SimpleRateLimitEnforcer
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component Posthog
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component SimpleQuotaEnforcer
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 08:46:01] Stopping component OpenTelemetryClient
+[32mINFO[0m:     [28-05-2026 08:46:01] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 08:46:01] Finished server process [[36m8880[0m]
+[33mWARNING[0m:  [28-05-2026 14:14:52] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 14:14:53] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component System
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component SimpleQuotaEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component SimpleRateLimitEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component LocalExecutor
+[36mDEBUG[0m:    [28-05-2026 14:14:53] Starting component SegmentAPI
+[31mERROR[0m:    [28-05-2026 14:14:53] Failed to send telemetry event ServerStartEvent: capture() takes 1 positional argument but 3 were given
+[32mINFO[0m:     [28-05-2026 14:14:53] Started server process [[36m14768[0m]
+[32mINFO[0m:     [28-05-2026 14:14:53] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 14:14:53] Application startup complete.
+[32mINFO[0m:     [28-05-2026 14:14:53] Uvicorn running on [1mhttp://localhost:8000[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 14:19:02] 127.0.0.1:56269 - "GET /api/v1/dashboard/stats HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:19:02] 127.0.0.1:56270 - "GET /api/v1/users/me HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:19:39] 127.0.0.1:54640 - "GET /api/v1/config HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:19:43] 127.0.0.1:53418 - "GET /api/v1/kg/stats HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:19:44] 127.0.0.1:51077 - "GET /api/v1/config HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:20:52] ::1:62052 - "GET /docs HTTP/1.1" 200
+[32mINFO[0m:     [28-05-2026 14:20:53] ::1:62052 - "GET /openapi.json HTTP/1.1" 200
+[32mINFO[0m:     [28-05-2026 14:20:53] ::1:62052 - "GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__5eb91166_ea58_4add_bff8_1b943848094e__0 HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:20:53] ::1:62052 - "GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__2ffdee3a_3161_47e9_8cbf_ca72d56b2762__1 HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:21:43] Shutting down
+[32mINFO[0m:     [28-05-2026 14:21:43] Waiting for application shutdown.
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component System
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component SegmentAPI
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component LocalExecutor
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component SimpleRateLimitEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component SimpleQuotaEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:21:43] Stopping component OpenTelemetryClient
+[32mINFO[0m:     [28-05-2026 14:21:43] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 14:21:43] Finished server process [[36m14768[0m]
+[33mWARNING[0m:  [28-05-2026 14:21:49] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 14:21:49] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component System
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component SimpleQuotaEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component SimpleRateLimitEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component LocalExecutor
+[36mDEBUG[0m:    [28-05-2026 14:21:49] Starting component SegmentAPI
+[31mERROR[0m:    [28-05-2026 14:21:49] Failed to send telemetry event ServerStartEvent: capture() takes 1 positional argument but 3 were given
+[32mINFO[0m:     [28-05-2026 14:21:50] Started server process [[36m21432[0m]
+[32mINFO[0m:     [28-05-2026 14:21:50] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 14:21:50] Application startup complete.
+[32mINFO[0m:     [28-05-2026 14:21:50] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 14:23:17] ::1:60319 - "GET / HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:23:17] ::1:60319 - "GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7c33e7b5_1651_4480_b5d6_4a8cf989cc61__0 HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:23:17] ::1:60319 - "GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__b3f35b1d_90c3_46ef_be9d_42ecd82326e7__1 HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:23:18] ::1:60319 - "GET /favicon.ico HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:23:35] ::1:60319 - "GET / HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:23:35] ::1:60319 - "GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__7f321f23_874e_4fc1_8343_1bc9ac3a6428__0 HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:23:35] ::1:62343 - "GET /hybridaction/zybTrackerStatisticsAction?data=%7B%7D&__callback__=__cb__zybTrackerStatisticsAction__9eeab02d_205e_4654_8657_e8fefc4af4cd__1 HTTP/1.1" 404
+[32mINFO[0m:     [28-05-2026 14:31:36] Shutting down
+[32mINFO[0m:     [28-05-2026 14:31:36] Waiting for application shutdown.
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component System
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component SegmentAPI
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component LocalExecutor
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component SimpleRateLimitEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component SimpleQuotaEnforcer
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:31:36] Stopping component OpenTelemetryClient
+[32mINFO[0m:     [28-05-2026 14:31:36] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 14:31:36] Finished server process [[36m21432[0m]
+[33mWARNING[0m:  [28-05-2026 14:33:39] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 14:33:39] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 14:33:39] Starting component System
+[36mDEBUG[0m:    [28-05-2026 14:33:39] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 14:33:39] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [28-05-2026 14:33:39] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:33:39] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:33:39] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:33:39] Starting component SegmentAPI
+[32mINFO[0m:     [28-05-2026 14:33:40] Started server process [[36m24056[0m]
+[32mINFO[0m:     [28-05-2026 14:33:40] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 14:33:40] Application startup complete.
+[32mINFO[0m:     [28-05-2026 14:33:40] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 14:45:51] Shutting down
+[32mINFO[0m:     [28-05-2026 14:45:51] Waiting for application shutdown.
+[32mINFO[0m:     [28-05-2026 14:45:51] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 14:45:51] Finished server process [[36m24056[0m]
+[33mWARNING[0m:  [28-05-2026 14:46:12] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 14:46:12] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 14:46:12] Starting component System
+[36mDEBUG[0m:    [28-05-2026 14:46:12] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 14:46:12] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [28-05-2026 14:46:12] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:46:12] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:46:12] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:46:12] Starting component SegmentAPI
+[32mINFO[0m:     [28-05-2026 14:46:12] Started server process [[36m24480[0m]
+[32mINFO[0m:     [28-05-2026 14:46:12] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 14:46:12] Application startup complete.
+[32mINFO[0m:     [28-05-2026 14:46:12] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 14:50:21] Shutting down
+[32mINFO[0m:     [28-05-2026 14:50:21] Waiting for application shutdown.
+[32mINFO[0m:     [28-05-2026 14:50:21] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 14:50:21] Finished server process [[36m24480[0m]
+[33mWARNING[0m:  [28-05-2026 14:50:40] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 14:50:40] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 14:50:40] Starting component System
+[36mDEBUG[0m:    [28-05-2026 14:50:40] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 14:50:40] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [28-05-2026 14:50:40] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:50:40] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:50:40] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:50:40] Starting component SegmentAPI
+[32mINFO[0m:     [28-05-2026 14:50:40] Started server process [[36m24152[0m]
+[32mINFO[0m:     [28-05-2026 14:50:40] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 14:50:40] Application startup complete.
+[32mINFO[0m:     [28-05-2026 14:50:40] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 14:54:02] Shutting down
+[32mINFO[0m:     [28-05-2026 14:54:02] Waiting for application shutdown.
+[32mINFO[0m:     [28-05-2026 14:54:02] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 14:54:02] Finished server process [[36m24152[0m]
+[33mWARNING[0m:  [28-05-2026 14:56:46] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 14:56:47] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 14:56:47] Starting component System
+[36mDEBUG[0m:    [28-05-2026 14:56:47] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 14:56:47] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [28-05-2026 14:56:47] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 14:56:47] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 14:56:47] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 14:56:47] Starting component SegmentAPI
+[32mINFO[0m:     [28-05-2026 14:56:47] Started server process [[36m24996[0m]
+[32mINFO[0m:     [28-05-2026 14:56:47] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 14:56:47] Application startup complete.
+[32mINFO[0m:     [28-05-2026 14:56:47] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 14:59:04] Shutting down
+[32mINFO[0m:     [28-05-2026 14:59:04] Waiting for application shutdown.
+[32mINFO[0m:     [28-05-2026 14:59:04] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 14:59:04] Finished server process [[36m24996[0m]
+[33mWARNING[0m:  [28-05-2026 15:13:09] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 15:13:10] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 15:13:10] Starting component System
+[36mDEBUG[0m:    [28-05-2026 15:13:10] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 15:13:10] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [28-05-2026 15:13:10] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 15:13:10] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 15:13:10] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 15:13:10] Starting component SegmentAPI
+[32mINFO[0m:     [28-05-2026 15:13:10] Started server process [[36m25136[0m]
+[32mINFO[0m:     [28-05-2026 15:13:10] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 15:13:10] Application startup complete.
+[32mINFO[0m:     [28-05-2026 15:13:10] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [28-05-2026 15:22:40] Shutting down
+[32mINFO[0m:     [28-05-2026 15:22:40] Waiting for application shutdown.
+[32mINFO[0m:     [28-05-2026 15:22:40] Application shutdown complete.
+[32mINFO[0m:     [28-05-2026 15:22:40] Finished server process [[36m25136[0m]
+[33mWARNING[0m:  [28-05-2026 15:23:28] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [28-05-2026 15:23:28] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [28-05-2026 15:23:28] Starting component System
+[36mDEBUG[0m:    [28-05-2026 15:23:28] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [28-05-2026 15:23:28] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [28-05-2026 15:23:28] Starting component SqliteDB
+[36mDEBUG[0m:    [28-05-2026 15:23:28] Starting component Posthog
+[36mDEBUG[0m:    [28-05-2026 15:23:28] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [28-05-2026 15:23:28] Starting component SegmentAPI
+[32mINFO[0m:     [28-05-2026 15:23:28] Started server process [[36m25008[0m]
+[32mINFO[0m:     [28-05-2026 15:23:28] Waiting for application startup.
+[32mINFO[0m:     [28-05-2026 15:23:28] Application startup complete.
+[32mINFO[0m:     [28-05-2026 15:23:28] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[33mWARNING[0m:  [29-05-2026 08:56:38] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [29-05-2026 08:56:38] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [29-05-2026 08:56:38] Starting component System
+[36mDEBUG[0m:    [29-05-2026 08:56:38] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [29-05-2026 08:56:38] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [29-05-2026 08:56:38] Starting component SqliteDB
+[36mDEBUG[0m:    [29-05-2026 08:56:38] Starting component Posthog
+[36mDEBUG[0m:    [29-05-2026 08:56:38] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [29-05-2026 08:56:38] Starting component SegmentAPI
+[32mINFO[0m:     [29-05-2026 08:56:38] Started server process [[36m21828[0m]
+[32mINFO[0m:     [29-05-2026 08:56:38] Waiting for application startup.
+[32mINFO[0m:     [29-05-2026 08:56:38] Application startup complete.
+[32mINFO[0m:     [29-05-2026 08:56:38] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [29-05-2026 08:57:53] 127.0.0.1:61846 - "GET /api/v1/tenants/default_tenant HTTP/1.1" 200
+[32mINFO[0m:     [29-05-2026 08:57:53] 127.0.0.1:61846 - "GET /api/v1/databases/default_database?tenant=default_tenant HTTP/1.1" 200
+[31mERROR[0m:    [29-05-2026 08:57:53] no such column: collections.topic
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 80, in catch_exceptions_middleware
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\auth\fastapi.py", line 206, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 367, in create_collection
+    return self._api.create_collection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\api\segment.py", line 166, in create_collection
+    coll, created = self._sysdb.create_collection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 209, in create_collection
+    existing = self.get_collections(name=name, tenant=tenant, database=database)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 432, in get_collections
+    rows = cur.execute(sql, params).fetchall()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: collections.topic
+[32mINFO[0m:     [29-05-2026 08:57:53] 127.0.0.1:61846 - "POST /api/v1/collections?tenant=default_tenant&database=default_database HTTP/1.1" 500
+[32mINFO[0m:     [29-05-2026 08:58:46] 127.0.0.1:52810 - "GET /api/v1/tenants/default_tenant HTTP/1.1" 200
+[32mINFO[0m:     [29-05-2026 08:58:46] 127.0.0.1:52810 - "GET /api/v1/databases/default_database?tenant=default_tenant HTTP/1.1" 200
+[31mERROR[0m:    [29-05-2026 08:58:46] no such column: collections.topic
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 80, in catch_exceptions_middleware
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\auth\fastapi.py", line 206, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 367, in create_collection
+    return self._api.create_collection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\api\segment.py", line 166, in create_collection
+    coll, created = self._sysdb.create_collection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 209, in create_collection
+    existing = self.get_collections(name=name, tenant=tenant, database=database)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 432, in get_collections
+    rows = cur.execute(sql, params).fetchall()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: collections.topic
+[32mINFO[0m:     [29-05-2026 08:58:46] 127.0.0.1:52810 - "POST /api/v1/collections?tenant=default_tenant&database=default_database HTTP/1.1" 500
+[33mWARNING[0m:  [29-05-2026 09:25:09] chroma_server_nofile is not supported on Windows. chroma_server_nofile will not be set.
+[32mINFO[0m:     [29-05-2026 09:25:09] Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[36mDEBUG[0m:    [29-05-2026 09:25:09] Starting component System
+[36mDEBUG[0m:    [29-05-2026 09:25:09] Starting component OpenTelemetryClient
+[36mDEBUG[0m:    [29-05-2026 09:25:09] Starting component SimpleAssignmentPolicy
+[36mDEBUG[0m:    [29-05-2026 09:25:09] Starting component SqliteDB
+[36mDEBUG[0m:    [29-05-2026 09:25:09] Starting component Posthog
+[36mDEBUG[0m:    [29-05-2026 09:25:09] Starting component LocalSegmentManager
+[36mDEBUG[0m:    [29-05-2026 09:25:09] Starting component SegmentAPI
+[32mINFO[0m:     [29-05-2026 09:25:09] Started server process [[36m14488[0m]
+[32mINFO[0m:     [29-05-2026 09:25:09] Waiting for application startup.
+[32mINFO[0m:     [29-05-2026 09:25:09] Application startup complete.
+[32mINFO[0m:     [29-05-2026 09:25:09] Uvicorn running on [1mhttp://localhost:8001[0m (Press CTRL+C to quit)
+[32mINFO[0m:     [29-05-2026 09:25:29] 127.0.0.1:54581 - "GET /api/v1/tenants/default_tenant HTTP/1.1" 200
+[32mINFO[0m:     [29-05-2026 09:25:29] 127.0.0.1:54581 - "GET /api/v1/databases/default_database?tenant=default_tenant HTTP/1.1" 200
+[31mERROR[0m:    [29-05-2026 09:25:29] no such column: collections.topic
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 80, in catch_exceptions_middleware
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\auth\fastapi.py", line 206, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 367, in create_collection
+    return self._api.create_collection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\api\segment.py", line 166, in create_collection
+    coll, created = self._sysdb.create_collection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 209, in create_collection
+    existing = self.get_collections(name=name, tenant=tenant, database=database)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 432, in get_collections
+    rows = cur.execute(sql, params).fetchall()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: collections.topic
+[32mINFO[0m:     [29-05-2026 09:25:29] 127.0.0.1:54581 - "POST /api/v1/collections?tenant=default_tenant&database=default_database HTTP/1.1" 500
+[32mINFO[0m:     [29-05-2026 09:28:31] 127.0.0.1:59617 - "GET /api/v1/tenants/default_tenant HTTP/1.1" 200
+[32mINFO[0m:     [29-05-2026 09:28:31] 127.0.0.1:59617 - "GET /api/v1/databases/default_database?tenant=default_tenant HTTP/1.1" 200
+[31mERROR[0m:    [29-05-2026 09:28:31] no such column: collections.topic
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 159, in call_next
+    message = await recv_stream.receive()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\streams\memory.py", line 132, in receive
+    raise EndOfStream from None
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 80, in catch_exceptions_middleware
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 165, in call_next
+    raise app_exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\middleware\exceptions.py", line 65, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 756, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 776, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 297, in handle
+    await self.app(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 77, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\routing.py", line 72, in app
+    response = await func(request)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\fastapi\routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\starlette\concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 2518, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\anyio\_backends\_asyncio.py", line 1002, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\auth\fastapi.py", line 206, in wrapped
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\server\fastapi\__init__.py", line 367, in create_collection
+    return self._api.create_collection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\api\segment.py", line 166, in create_collection
+    coll, created = self._sysdb.create_collection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 209, in create_collection
+    existing = self.get_collections(name=name, tenant=tenant, database=database)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\huhu\Desktop\openai\rag-qa-system\.venv311\Lib\site-packages\chromadb\db\mixins\sysdb.py", line 432, in get_collections
+    rows = cur.execute(sql, params).fetchall()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: collections.topic
+[32mINFO[0m:     [29-05-2026 09:28:31] 127.0.0.1:59617 - "POST /api/v1/collections?tenant=default_tenant&database=default_database HTTP/1.1" 500
+[32mINFO[0m:     [29-05-2026 09:29:41] Shutting down
+[32mINFO[0m:     [29-05-2026 09:29:41] Waiting for application shutdown.
+[32mINFO[0m:     [29-05-2026 09:29:41] Application shutdown complete.
+[32mINFO[0m:     [29-05-2026 09:29:41] Finished server process [[36m14488[0m]
